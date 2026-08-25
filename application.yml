@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: prompt-registry-demo
+
+langfuse:
+  host: "http://localhost:3000"
+  public-key: "pk-lf-1234567890"
+  secret-key: "sk-lf-1234567890"
